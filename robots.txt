@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thereforetheme-blip.github.io/nurmetal/sitemap.xml
